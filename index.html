@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Blog preview card</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        height: 100vh;
+        background-color: hsl(47, 88%, 63%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Figtree, sans-serif;
+      }
+      .container {
+        width: 400px;
+        background-color: white;
+        padding: 20px;
+        border-radius: 16px;
+        box-shadow: 8px 8px 0px hsl(0, 0%, 7%);
+        border: 1px solid hsl(0, 0%, 7%);
+      }
+      .container > img {
+        width: 100%;
+        border-radius: 16px;
+        object-fit: cover;
+        margin-bottom: 16px;
+      }
+      .tag {
+        margin-top: 10px;
+        padding: 5px 10px;
+        background-color: hsl(47, 88%, 63%);
+        font-weight: 800;
+        border-radius: 4px;
+      }
+      .date {
+        margin: 20px 0;
+        margin-bottom: 10px;
+        color: hsl(0, 0%, 7%);
+        font-weight: 500;
+      }
+      h3 {
+        font-size: 22px;
+        font-weight: 800;
+        cursor: pointer;
+        transition: 0.2s ease;
+      }
+      h3:hover {
+        color: hsl(47, 88%, 63%);
+      }
+      .content {
+        margin: 20px 0;
+        color: hsl(0, 0%, 42%);
+        font-weight: 500;
+      }
+      .profile {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .avatar {
+        width: 40px;
+        height: 40px;
+      }
+      .profile > span {
+        font-weight: 900;
+        font-size: 16px;
+      }
+      @media (min-width: 768px) {
+        .container {
+          max-width: 400px;
+          padding: 32px;
+        }
+      }
+      @media (min-width: 1440px) {
+        .container {
+          max-width: 420px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <img src="assets/images/illustration-article.svg" alt="" />
+        <span class="tag">Learning</span>
+        <br />
+        <p class="date">Published 21 Dec 2023</p>
+        <h3>HTML & CSS foundations</h3>
+        <p class="content">
+          These languages are the backbone of every website, defining structure,
+          content, and presentation.
+        </p>
+        <div class="profile">
+          <img class="avatar" src="assets/images/image-avatar.webp" alt="" />
+          <span> Greg Hooper</span>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
